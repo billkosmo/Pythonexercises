@@ -12,7 +12,7 @@ print(student.index(18)) # βρισκει και εμφανιζει την θε�
 for m in student:
     print(m , end=" ")
 
-    print() # aαυτο αναγκαζει τον κερσορα να παει απο κατω
+    print() # αυτο αναγκαζει τον κερσορα να παει απο κατω
 
 if "bill" in student:
     print("He is here!")
