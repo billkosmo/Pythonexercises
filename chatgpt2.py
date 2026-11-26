@@ -351,7 +351,7 @@ def student_report():
         if len(students[stuid]["Grades"]) > 0:
           print("Grades: ", end="") 
           for i in students[stuid]["Grades"]:
-           print(i, end =", ")
+           print(i, end =" ")
           print()
           print(f"Total course: {len(students[stuid]["Grades"])}")
           average = sum(students[stuid]["Grades"])/len(students[stuid]["Grades"])

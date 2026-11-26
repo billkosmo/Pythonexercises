@@ -27,10 +27,10 @@
 # αμα θες η αριθμηση σου να αρχιζει απο το τελος δλδ απο τα δεξια προς τα αριστερα τοτε τα steps αρχιζουν απο το -1..
 #print(anapodo_gamwtw)
 
-url1 = "https://google.com"
+#url1 = "https://google.com"
 #slice1 = slice(8,14)
 #print(url1[slice1])
 #το slice ουσιαστικα το φτιαχνεις σαν ενα μεμονομενο tool και πας και το βαζεις πανω σε ενα str για να δουλεψει με τις αγγιλες
  
-slice2 = slice(8,-4)
-print(url1[slice2])
+#slice2 = slice(8,-4)
+#print(url1[slice2])
