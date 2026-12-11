@@ -1,0 +1,5 @@
+BOOKING | ID: 49321 | Room: 101 | Total: 135
+BOOKING | ID: 30880 | Room: 105 | Total: 270
+BOOKING | ID: 75643 | Room: 101 | Total: 0
+BOOKING | ID: 55063 | Room: 101 | Total: 0
+BOOKING | ID: 82052 | Room: 101 | Total: 0
